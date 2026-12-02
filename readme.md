@@ -102,3 +102,8 @@ Run the standalone Montoya contract test suite (compiles, runs `BridgeTest`, and
 ## 🛡️ Disclaimer
 
 This software is provided for **educational and authorized security testing** purposes only. Always obtain explicit written permission before testing any target.
+
+## Application
+
+1. https://addons.mozilla.org/en-US/firefox/addon/zmtrix/ Firefox extensions
+2. HadBrowser Private Coming Soon
